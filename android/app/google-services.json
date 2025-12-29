@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1016729698588",
+    "project_id": "learn-eaze-app",
+    "storage_bucket": "learn-eaze-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016729698588:android:0672f618e077bb7cdcbad9",
+        "android_client_info": {
+          "package_name": "com.example.learn_eazeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBbD--7vQIy6cHlPDBewVF9k4ur3tSADc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
